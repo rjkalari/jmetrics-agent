@@ -2,7 +2,7 @@
 name = "jmetrics"
 version = "0.1.0"
 description = "Jira delivery metrics explained by a Claude agent"
-requires-python = ">=3.11"
+requires-python = ">=3.9"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
