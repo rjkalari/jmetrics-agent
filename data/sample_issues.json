@@ -1,0 +1,1651 @@
+[
+  {
+    "key": "JM-101",
+    "summary": "Report totals off by one day",
+    "type": "Bug",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-15T19:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-16T16:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-102",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Ravi",
+    "story_points": 8,
+    "sprint": "Sprint 13",
+    "labels": [
+      "at-risk"
+    ],
+    "created": "2026-12-12T12:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-12T19:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-15T22:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-103",
+    "summary": "Wrong tax on schemes",
+    "type": "Bug",
+    "status": "In Review",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-17T13:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-18T17:55:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-18T17:55:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-104",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": 8,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-24T23:00:00+00:00",
+    "resolved": "2026-11-30T22:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-27T23:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-28T18:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-30T22:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-105",
+    "summary": "Login loop on Android 14",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Ravi",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-24T00:00:00+00:00",
+    "resolved": "2026-11-29T17:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-25T09:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-27T02:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-27T16:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Review",
+        "to": "Done"
+      },
+      {
+        "at": "2026-11-29T01:00:00+00:00",
+        "by": "Ravi",
+        "from": "Done",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-29T17:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-106",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-07T07:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-08T21:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-107",
+    "summary": "Wrong tax on schemes",
+    "type": "Bug",
+    "status": "Blocked",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-02T13:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-06T02:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-09T22:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "JM-108",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Karan",
+    "story_points": 3,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-15T08:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-16T15:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-109",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Ravi",
+    "story_points": 8,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-06T04:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-07T15:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-110",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Neha",
+    "story_points": 5,
+    "sprint": "Sprint 13",
+    "labels": [
+      "at-risk"
+    ],
+    "created": "2026-12-03T14:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-04T00:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-04T18:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-111",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": 8,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-18T02:00:00+00:00",
+    "resolved": "2026-11-26T02:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-18T07:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-22T02:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-26T02:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-112",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Ravi",
+    "story_points": 2,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-29T05:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-03T05:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-07T05:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-113",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-27T22:00:00+00:00",
+    "resolved": "2026-12-04T22:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-28T22:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-01T23:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-04T22:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-114",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "To Do",
+    "assignee": "Ravi",
+    "story_points": 5,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-24T09:00:00+00:00",
+    "resolved": null,
+    "changelog": []
+  },
+  {
+    "key": "JM-115",
+    "summary": "Duplicate invoices on retry",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": null,
+    "labels": [],
+    "created": "2026-12-08T21:00:00+00:00",
+    "resolved": "2026-12-17T15:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-11T20:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-15T05:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-17T15:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-116",
+    "summary": "Report totals off by one day",
+    "type": "Bug",
+    "status": "In Progress",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-03T12:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-07T05:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-117",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": 1,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-26T18:00:00+00:00",
+    "resolved": "2026-12-01T09:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-26T22:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-27T11:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-01T09:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-118",
+    "summary": "Set up error alerts",
+    "type": "Task",
+    "status": "In Progress",
+    "assignee": "Ravi",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-13T02:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-15T20:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-119",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-05T15:00:00+00:00",
+    "resolved": "2026-12-11T00:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-07T23:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-10T14:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-11T00:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-120",
+    "summary": "Scheme eligibility rules",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Ravi",
+    "story_points": 2,
+    "sprint": null,
+    "labels": [
+      "at-risk"
+    ],
+    "created": "2026-12-11T11:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-14T00:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-121",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": 5,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-12T15:00:00+00:00",
+    "resolved": "2026-11-14T21:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-12T20:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-13T11:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-14T21:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-122",
+    "summary": "Set up error alerts",
+    "type": "Task",
+    "status": "To Do",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-14T13:00:00+00:00",
+    "resolved": null,
+    "changelog": []
+  },
+  {
+    "key": "JM-123",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "In Review",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-11T21:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-13T01:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-14T18:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-124",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": 1,
+    "sprint": null,
+    "labels": [],
+    "created": "2026-11-27T17:00:00+00:00",
+    "resolved": "2026-12-02T03:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-30T16:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-01T16:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-02T03:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-125",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Ravi",
+    "story_points": 8,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-12T21:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-16T01:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-17T12:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-126",
+    "summary": "Duplicate invoices on retry",
+    "type": "Bug",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-14T08:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-18T07:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-127",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": 8,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-13T18:00:00+00:00",
+    "resolved": "2026-12-17T23:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-14T10:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-14T23:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-17T23:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-128",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-02T07:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-05T08:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-129",
+    "summary": "Beat plan export",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Ravi",
+    "story_points": 8,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-05T15:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-06T08:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-130",
+    "summary": "Beat plan export",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Neha",
+    "story_points": 1,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-07T10:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-07T20:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-08T11:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-131",
+    "summary": "Order sync fails offline",
+    "type": "Bug",
+    "status": "In Review",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-01T13:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-05T11:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-07T21:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-132",
+    "summary": "Migrate cron to queue",
+    "type": "Task",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-13T17:00:00+00:00",
+    "resolved": "2026-11-19T04:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-14T13:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-14T22:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-16T17:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      },
+      {
+        "at": "2026-11-18T19:00:00+00:00",
+        "by": "Meera",
+        "from": "Done",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-19T04:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-133",
+    "summary": "Login loop on Android 14",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-25T01:00:00+00:00",
+    "resolved": "2026-11-28T13:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-26T11:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-27T11:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-28T13:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-134",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "Done",
+    "assignee": null,
+    "story_points": null,
+    "sprint": null,
+    "labels": [],
+    "created": "2026-11-20T21:00:00+00:00",
+    "resolved": "2026-11-27T15:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-24T18:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-25T11:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-27T15:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-135",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": 5,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-18T07:00:00+00:00",
+    "resolved": "2026-11-23T14:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-19T15:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-19T22:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-23T14:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-136",
+    "summary": "Upgrade payment SDK",
+    "type": "Task",
+    "status": "In Review",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-30T07:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-04T01:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-07T01:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-137",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": 1,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-01T17:00:00+00:00",
+    "resolved": "2026-12-09T09:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-03T13:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-06T00:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-09T09:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-138",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "To Do",
+    "assignee": "Karan",
+    "story_points": 2,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-14T20:00:00+00:00",
+    "resolved": null,
+    "changelog": []
+  },
+  {
+    "key": "JM-139",
+    "summary": "Migrate cron to queue",
+    "type": "Task",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-25T23:00:00+00:00",
+    "resolved": "2026-12-08T09:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-27T17:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-30T13:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-02T08:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      },
+      {
+        "at": "2026-12-06T01:00:00+00:00",
+        "by": "Meera",
+        "from": "Done",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-08T09:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-140",
+    "summary": "Wrong tax on schemes",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": null,
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-05T05:00:00+00:00",
+    "resolved": "2026-12-12T21:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-06T07:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-09T17:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-12T21:00:00+00:00",
+        "by": "Project Lead",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-141",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": 8,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-12-04T05:00:00+00:00",
+    "resolved": "2026-12-12T23:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-06T17:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-09T05:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-12T23:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-142",
+    "summary": "Beat plan export",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": 2,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-12T09:00:00+00:00",
+    "resolved": "2026-12-18T04:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-13T00:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-14T10:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-18T04:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-143",
+    "summary": "Outlet geo-tagging",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": 5,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-02T03:00:00+00:00",
+    "resolved": "2026-12-16T08:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-04T12:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-08T00:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-11T05:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      },
+      {
+        "at": "2026-12-12T09:00:00+00:00",
+        "by": "Neha",
+        "from": "Done",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-16T08:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-144",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": 8,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-03T18:00:00+00:00",
+    "resolved": "2026-11-13T04:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-07T15:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-10T13:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-13T04:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-145",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Neha",
+    "story_points": 5,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-17T21:00:00+00:00",
+    "resolved": "2026-11-27T19:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-20T09:00:00+00:00",
+        "by": "Neha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-23T19:00:00+00:00",
+        "by": "Neha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-27T19:00:00+00:00",
+        "by": "Neha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-146",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "In Review",
+    "assignee": "Karan",
+    "story_points": 5,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-06T19:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-08T06:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-11T19:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-147",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Blocked",
+    "assignee": "Meera",
+    "story_points": 5,
+    "sprint": "Sprint 14",
+    "labels": [
+      "at-risk"
+    ],
+    "created": "2026-11-29T11:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-02T12:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-03T02:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "JM-148",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": 1,
+    "sprint": null,
+    "labels": [],
+    "created": "2026-11-21T05:00:00+00:00",
+    "resolved": "2026-11-27T01:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-22T11:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-24T20:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-27T01:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-149",
+    "summary": "Report totals off by one day",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Asha",
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-23T03:00:00+00:00",
+    "resolved": "2026-11-30T17:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-25T08:00:00+00:00",
+        "by": "Asha",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-27T17:00:00+00:00",
+        "by": "Asha",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-30T17:00:00+00:00",
+        "by": "Asha",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-150",
+    "summary": "Scheme eligibility rules",
+    "type": "Story",
+    "status": "To Do",
+    "assignee": "Karan",
+    "story_points": 2,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-30T05:00:00+00:00",
+    "resolved": null,
+    "changelog": []
+  },
+  {
+    "key": "JM-151",
+    "summary": "Add API rate limiting",
+    "type": "Task",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": null,
+    "labels": [],
+    "created": "2026-11-13T18:00:00+00:00",
+    "resolved": "2026-11-20T08:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-14T08:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-17T22:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-20T08:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-152",
+    "summary": "Beat plan export",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": 5,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-01T06:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-03T03:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-153",
+    "summary": "Distributor order upload",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": 2,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-11-13T17:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-14T05:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-154",
+    "summary": "Wrong tax on schemes",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": "Sprint 12",
+    "labels": [],
+    "created": "2026-12-02T14:00:00+00:00",
+    "resolved": "2026-12-10T09:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-12-03T21:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-06T12:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-12-10T09:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-155",
+    "summary": "Login loop on Android 14",
+    "type": "Bug",
+    "status": "To Do",
+    "assignee": "Meera",
+    "story_points": null,
+    "sprint": "Sprint 14",
+    "labels": [
+      "at-risk"
+    ],
+    "created": "2026-12-10T13:00:00+00:00",
+    "resolved": null,
+    "changelog": []
+  },
+  {
+    "key": "JM-156",
+    "summary": "Van sales invoice PDF",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": null,
+    "story_points": 1,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-09T20:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-13T17:00:00+00:00",
+        "by": "Project Lead",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "JM-157",
+    "summary": "Order sync fails offline",
+    "type": "Bug",
+    "status": "Done",
+    "assignee": "Karan",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-25T01:00:00+00:00",
+    "resolved": "2026-12-05T22:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-28T15:00:00+00:00",
+        "by": "Karan",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-30T14:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-30T19:00:00+00:00",
+        "by": "Karan",
+        "from": "In Review",
+        "to": "Done"
+      },
+      {
+        "at": "2026-12-03T04:00:00+00:00",
+        "by": "Karan",
+        "from": "Done",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-12-05T22:00:00+00:00",
+        "by": "Karan",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-158",
+    "summary": "Report totals off by one day",
+    "type": "Bug",
+    "status": "In Review",
+    "assignee": "Ravi",
+    "story_points": null,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-11-17T20:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-11-20T18:00:00+00:00",
+        "by": "Ravi",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-24T09:00:00+00:00",
+        "by": "Ravi",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "JM-159",
+    "summary": "Retailer onboarding flow",
+    "type": "Story",
+    "status": "Done",
+    "assignee": "Meera",
+    "story_points": 5,
+    "sprint": "Sprint 14",
+    "labels": [],
+    "created": "2026-11-10T10:00:00+00:00",
+    "resolved": "2026-11-15T05:00:00+00:00",
+    "changelog": [
+      {
+        "at": "2026-11-11T01:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "at": "2026-11-12T16:00:00+00:00",
+        "by": "Meera",
+        "from": "In Progress",
+        "to": "In Review"
+      },
+      {
+        "at": "2026-11-15T05:00:00+00:00",
+        "by": "Meera",
+        "from": "In Review",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "JM-160",
+    "summary": "Beat plan export",
+    "type": "Story",
+    "status": "In Progress",
+    "assignee": "Meera",
+    "story_points": 8,
+    "sprint": "Sprint 13",
+    "labels": [],
+    "created": "2026-12-16T03:00:00+00:00",
+    "resolved": null,
+    "changelog": [
+      {
+        "at": "2026-12-17T10:00:00+00:00",
+        "by": "Meera",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  }
+]
